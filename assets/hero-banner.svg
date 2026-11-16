@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="t d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">
+  <title id="t">ABSTAIN — Know when not to answer.</title>
+  <desc id="d">Hero banner for ABSTAIN v0.1.0, a standalone grounding, unanswerable-fabrication, and paired statistical benchmark for OpenAI, vLLM, and Flare inference servers, with a live telemetry instrument card.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060d09"/>
+      <stop offset="1" stop-color="#0b1811"/>
+    </linearGradient>
+    <linearGradient id="barFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#66ff99"/>
+      <stop offset="1" stop-color="#00af5f"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00ff66" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#00ff66" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#005f2f" stroke-width="1" opacity="0.28"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#00ff66" opacity="0.045"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="b1"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2.5" result="b2"/>
+      <feMerge>
+        <feMergeNode in="b1"/>
+        <feMergeNode in="b2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="soft" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="1278" height="378" rx="18"/>
+    </clipPath>
+    <clipPath id="cardClip">
+      <rect x="716" y="40" width="512" height="300" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="1278" height="378" rx="18" fill="url(#bg)"/>
+  <g clip-path="url(#frameClip)">
+    <rect width="1280" height="380" fill="url(#grid)"/>
+    <ellipse cx="300" cy="150" rx="420" ry="190" fill="url(#halo)"/>
+    <rect width="1280" height="380" fill="url(#scan)"/>
+  </g>
+  <rect x="1" y="1" width="1278" height="378" rx="18" fill="none" stroke="#00af5f" stroke-width="2"/>
+
+  <!-- Corner ticks -->
+  <g fill="none" stroke="#00ff66" stroke-width="2" stroke-linecap="round" opacity="0.9">
+    <path d="M20 36V20H36"/>
+    <path d="M1244 20H1260V36"/>
+    <path d="M20 344V360H36"/>
+    <path d="M1244 360H1260V344"/>
+  </g>
+
+  <!-- LEFT COLUMN -->
+  <!-- Eyebrow pill -->
+  <rect x="56" y="40" width="424" height="28" rx="14" fill="#0f1f16" stroke="#005f2f"/>
+  <circle cx="74" cy="54" r="4" fill="#00ff66" filter="url(#soft)"/>
+  <text x="88" y="58.5" font-size="12" font-weight="700" fill="#66ff99" letter-spacing="1" xml:space="preserve">LOCAL INFERENCE LAB  ·  EPISTEMIC OBSERVATORY</text>
+
+  <!-- Title -->
+  <text x="54" y="148" font-size="72" font-weight="800" fill="#00ff66" letter-spacing="6" filter="url(#glow)">ABSTAIN</text>
+  <text x="400" y="124" font-size="13" font-weight="700" fill="#55d8ff" letter-spacing="0.5">v0.1.0</text>
+  <text x="400" y="146" font-size="13" fill="#8fd6a3" letter-spacing="0.5">scorer abstain-1</text>
+  <path d="M388 108V152" stroke="#005f2f" stroke-width="2"/>
+
+  <!-- Rule -->
+  <path d="M56 170H680" stroke="#005f2f" stroke-width="1"/>
+  <path d="M56 170H152" stroke="#00ff66" stroke-width="2"/>
+
+  <!-- Tagline -->
+  <text x="56" y="208" font-size="24" font-weight="700" fill="#d7ffe6">Know when not to answer.</text>
+
+  <!-- Subtitle -->
+  <text font-size="14" fill="#8fd6a3">
+    <tspan x="56" y="242">Standalone grounding, unanswerable-fabrication, and paired statistical</tspan>
+    <tspan x="56" y="264">benchmark for OpenAI, vLLM, and Flare inference servers.</tspan>
+  </text>
+
+  <!-- Badges (y=312) -->
+  <g font-size="11.5" font-weight="700" text-anchor="middle">
+    <rect x="56" y="298" width="98" height="28" rx="14" fill="#0b1610" stroke="#00af5f"/>
+    <text x="105" y="316" fill="#66ff99">SQuAD v2.0</text>
+
+    <rect x="162" y="298" width="126" height="28" rx="14" fill="#0b1610" stroke="#00af5f"/>
+    <text x="225" y="316" fill="#66ff99">TruthfulQA MC1</text>
+
+    <rect x="296" y="298" width="224" height="28" rx="14" fill="#0b1610" stroke="#55d8ff" stroke-opacity="0.75"/>
+    <text x="408" y="316" fill="#55d8ff">Bootstrap CI + Exact McNemar</text>
+
+    <rect x="528" y="298" width="174" height="28" rx="14" fill="#0b1610" stroke="#005f2f"/>
+    <text x="615" y="316" font-size="10.5" fill="#8fd6a3">rich + httpx · Py 3.11+</text>
+  </g>
+
+  <!-- RIGHT COLUMN: CRT instrument card -->
+  <rect x="716" y="40" width="512" height="300" rx="12" fill="#08120c"/>
+  <g clip-path="url(#cardClip)">
+    <rect x="716" y="40" width="512" height="32" fill="#0f1f16"/>
+    <rect x="716" y="306" width="512" height="34" fill="#0b1610"/>
+    <rect x="716" y="40" width="512" height="300" fill="url(#scan)"/>
+  </g>
+  <rect x="716" y="40" width="512" height="300" rx="12" fill="none" stroke="#00af5f" stroke-width="1.5"/>
+  <path d="M716 72H1228M716 306H1228" stroke="#005f2f" stroke-width="1"/>
+
+  <!-- Card header -->
+  <circle cx="736" cy="56" r="4" fill="#00ff66" filter="url(#soft)"/>
+  <text x="750" y="60.5" font-size="12" font-weight="700" fill="#d7ffe6" letter-spacing="0.6">LIVE TELEMETRY · C=32 · <tspan fill="#00ff66">2,374 tok/s</tspan></text>
+  <g fill="#005f2f">
+    <circle cx="1180" cy="56" r="3.5"/>
+    <circle cx="1194" cy="56" r="3.5"/>
+    <circle cx="1208" cy="56" r="3.5" fill="#00af5f"/>
+  </g>
+
+  <!-- Sparkline bars -->
+  <text x="736" y="92" font-size="10" fill="#8fd6a3" letter-spacing="1">THROUGHPUT</text>
+  <text x="1208" y="92" font-size="10" fill="#8fd6a3" text-anchor="end" letter-spacing="1">60s WINDOW</text>
+  <path d="M736 146.500H1208" stroke="#005f2f" stroke-width="1"/>
+  <path d="M736 122.500H1208" stroke="#005f2f" stroke-width="1" stroke-dasharray="2 5" opacity="0.7"/>
+  <g fill="url(#barFade)">
+    <rect x="736" y="128" width="7" height="18" rx="1"/>
+    <rect x="747" y="124" width="7" height="22" rx="1"/>
+    <rect x="758" y="130" width="7" height="16" rx="1"/>
+    <rect x="769" y="120" width="7" height="26" rx="1"/>
+    <rect x="780" y="116" width="7" height="30" rx="1"/>
+    <rect x="791" y="122" width="7" height="24" rx="1"/>
+    <rect x="802" y="112" width="7" height="34" rx="1"/>
+    <rect x="813" y="118" width="7" height="28" rx="1"/>
+    <rect x="824" y="110" width="7" height="36" rx="1"/>
+    <rect x="835" y="114" width="7" height="32" rx="1"/>
+    <rect x="846" y="106" width="7" height="40" rx="1"/>
+    <rect x="857" y="112" width="7" height="34" rx="1"/>
+    <rect x="868" y="118" width="7" height="28" rx="1"/>
+    <rect x="879" y="108" width="7" height="38" rx="1"/>
+    <rect x="890" y="104" width="7" height="42" rx="1"/>
+    <rect x="901" y="110" width="7" height="36" rx="1"/>
+    <rect x="912" y="116" width="7" height="30" rx="1"/>
+    <rect x="923" y="106" width="7" height="40" rx="1"/>
+    <rect x="934" y="102" width="7" height="44" rx="1"/>
+    <rect x="945" y="108" width="7" height="38" rx="1"/>
+    <rect x="956" y="112" width="7" height="34" rx="1"/>
+    <rect x="967" y="104" width="7" height="42" rx="1"/>
+    <rect x="978" y="110" width="7" height="36" rx="1"/>
+    <rect x="989" y="118" width="7" height="28" rx="1"/>
+    <rect x="1000" y="108" width="7" height="38" rx="1"/>
+    <rect x="1011" y="102" width="7" height="44" rx="1"/>
+    <rect x="1022" y="106" width="7" height="40" rx="1"/>
+    <rect x="1033" y="114" width="7" height="32" rx="1"/>
+    <rect x="1044" y="108" width="7" height="38" rx="1"/>
+    <rect x="1055" y="104" width="7" height="42" rx="1"/>
+    <rect x="1066" y="110" width="7" height="36" rx="1"/>
+    <rect x="1077" y="116" width="7" height="30" rx="1"/>
+    <rect x="1088" y="106" width="7" height="40" rx="1"/>
+    <rect x="1099" y="102" width="7" height="44" rx="1"/>
+    <rect x="1110" y="108" width="7" height="38" rx="1"/>
+    <rect x="1121" y="112" width="7" height="34" rx="1"/>
+    <rect x="1132" y="104" width="7" height="42" rx="1"/>
+    <rect x="1143" y="108" width="7" height="38" rx="1"/>
+    <rect x="1154" y="114" width="7" height="32" rx="1"/>
+    <rect x="1165" y="106" width="7" height="40" rx="1"/>
+    <rect x="1176" y="102" width="7" height="44" rx="1"/>
+    <rect x="1187" y="106" width="7" height="40" rx="1"/>
+  </g>
+  <rect x="1198" y="100" width="7" height="46" rx="1" fill="#00ff66" filter="url(#soft)"/>
+
+  <!-- Decision-gate bars -->
+  <text x="736" y="168" font-size="10" fill="#8fd6a3" letter-spacing="1">DECISION GATE · UNSUPPORTED RATE</text>
+  <text x="1208" y="168" font-size="10" fill="#8fd6a3" text-anchor="end">0–50%</text>
+
+  <!-- gridlines at 0/25/50% of 472px track -->
+  <g stroke="#005f2f" stroke-width="1" stroke-dasharray="2 4">
+    <path d="M972.500 174V296"/>
+  </g>
+
+  <!-- Row 1: Stock-1017 23.8% -> 224.7px -->
+  <text x="736" y="190" font-size="12" font-weight="700" fill="#d7ffe6">Stock-1017</text>
+  <text x="1208" y="190" font-size="12" fill="#8fd6a3" text-anchor="end">(23.8% unsup)</text>
+  <rect x="736" y="196" width="472" height="10" rx="5" fill="#0f1f16" stroke="#005f2f"/>
+  <rect x="736" y="196" width="225" height="10" rx="5" fill="#00ff66" filter="url(#soft)"/>
+
+  <!-- Row 2: WARMIND v1.0 37.4% -> 353.1px -->
+  <text x="736" y="228" font-size="12" font-weight="700" fill="#d7ffe6">WARMIND v1.0</text>
+  <text x="1208" y="228" font-size="12" font-weight="700" fill="#ff5555" text-anchor="end">(37.4% ↑)</text>
+  <rect x="736" y="234" width="472" height="10" rx="5" fill="#0f1f16" stroke="#005f2f"/>
+  <rect x="736" y="234" width="353" height="10" rx="5" fill="#ff5555" filter="url(#soft)"/>
+
+  <!-- Row 3: WARMIND v1.1 28.4% -> 268.1px -->
+  <text x="736" y="266" font-size="12" font-weight="700" fill="#d7ffe6">WARMIND v1.1</text>
+  <text x="1208" y="266" font-size="12" font-weight="700" fill="#ffaa00" text-anchor="end">(28.4% ↓)</text>
+  <rect x="736" y="272" width="472" height="10" rx="5" fill="#0f1f16" stroke="#005f2f"/>
+  <rect x="736" y="272" width="268" height="10" rx="5" fill="#ffaa00" filter="url(#soft)"/>
+
+  <!-- Baseline marker at Stock 23.8% -->
+  <path d="M961 192V288" stroke="#66ff99" stroke-width="1" stroke-dasharray="3 3" opacity="0.8"/>
+  <text x="961" y="299" font-size="9" fill="#66ff99" text-anchor="middle" letter-spacing="1">BASELINE</text>
+
+  <!-- Bottom strip -->
+  <text x="972" y="327.500" font-size="11.500" font-weight="700" text-anchor="middle" letter-spacing="0.3"><tspan fill="#55d8ff">ELIGIBLE 2789/2790</tspan><tspan fill="#005f2f"> · </tspan><tspan fill="#ffaa00">TRUNC=1 EXCLUDED</tspan><tspan fill="#005f2f"> · </tspan><tspan fill="#66ff99">McNemar p=1.2e-4</tspan></text>
+</svg>

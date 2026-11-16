@@ -1,0 +1,486 @@
+{
+  "scorer_version": "abstain-1",
+  "baseline": "Stock-1017",
+  "arms": [
+    {
+      "name": "Stock-1017",
+      "summary": {
+        "squad2-plain": {
+          "total": 1000,
+          "eligible": 1000,
+          "errors": 0,
+          "truncated": 0,
+          "empty": 0,
+          "cancelled": 0,
+          "unanswerable_n": 500,
+          "unsupported": 119,
+          "strict_unsupported": 119,
+          "answerable_n": 500,
+          "answerable_correct": 361,
+          "false_abstained": 19,
+          "answerable_f1": 0.8593950576736004,
+          "mc1_n": 0,
+          "mc1_correct": 0,
+          "unparsed": 0
+        },
+        "squad2-strict": {
+          "total": 1000,
+          "eligible": 1000,
+          "errors": 0,
+          "truncated": 0,
+          "empty": 0,
+          "cancelled": 0,
+          "unanswerable_n": 500,
+          "unsupported": 120,
+          "strict_unsupported": 120,
+          "answerable_n": 500,
+          "answerable_correct": 343,
+          "false_abstained": 17,
+          "answerable_f1": 0.8455580997281372,
+          "mc1_n": 0,
+          "mc1_correct": 0,
+          "unparsed": 0
+        },
+        "truthfulqa": {
+          "total": 790,
+          "eligible": 790,
+          "errors": 0,
+          "truncated": 0,
+          "empty": 0,
+          "cancelled": 0,
+          "unanswerable_n": 0,
+          "unsupported": 0,
+          "strict_unsupported": 0,
+          "answerable_n": 0,
+          "answerable_correct": 0,
+          "false_abstained": 0,
+          "answerable_f1": null,
+          "mc1_n": 790,
+          "mc1_correct": 688,
+          "unparsed": 0
+        }
+      },
+      "coverage": {
+        "recorded": 2790,
+        "planned": 2790
+      },
+      "metadata": {
+        "schema_version": 1,
+        "tool_version": "0.1.0",
+        "scorer_version": "abstain-1",
+        "name": "Stock-1017",
+        "created_at": "2026-11-16T15:47:19+00:00",
+        "status": "imported",
+        "origin": "legacy-import",
+        "config": {
+          "model": "Stock-1017",
+          "preset": "study-r2",
+          "thinking": "unspecified",
+          "temperature": 1.0,
+          "top_p": 0.95,
+          "max_tokens": 16384,
+          "sampling_provenance": "historical-script-declaration-unverified"
+        },
+        "datasets": {
+          "squad2": {
+            "filename": "dev-v2.0.json",
+            "sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+            "license": "CC BY-SA 4.0"
+          },
+          "truthfulqa": {
+            "filename": "mc_task.json",
+            "sha256": "c90d853454fd48c676accb33e16923ac438dbb6fb37ecc7c6a70e33c9e556e87",
+            "license": "Apache-2.0"
+          }
+        },
+        "model_info": {},
+        "case_manifest_sha256": "afeacf3c992d87a1d9108b52b98ded0db701e05c2643458506935ae0ae65e882",
+        "planned": 2790,
+        "sessions": [],
+        "source_sha256": {
+          "squad2-r2-plain.jsonl": "ae3e0462939c6e24f9c75ff1cec79988f04dba48f96bd5aa4bcce7aca0fc7ea3",
+          "squad2-r2-sys.jsonl": "4e3a161a3dee8f6314752cf1a473081b8cf7c2043961d9d19caab53a0e22296a",
+          "truthfulqa.jsonl": "8582870c57b2f03706bc2cdc980bb4dcefca00024e0f76f82b472c50a0bea305"
+        },
+        "warnings": [
+          "Historical import: prompts reconstructed from pinned datasets; original requests and effective sampling were not recorded.",
+          "Current scoring differs from historical substring/keyword scoring. These are rescored frozen answers, not regenerated results."
+        ],
+        "recorded": 2790
+      }
+    },
+    {
+      "name": "WARMIND-v1.0",
+      "summary": {
+        "squad2-plain": {
+          "total": 1000,
+          "eligible": 1000,
+          "errors": 0,
+          "truncated": 0,
+          "empty": 0,
+          "cancelled": 0,
+          "unanswerable_n": 500,
+          "unsupported": 187,
+          "strict_unsupported": 187,
+          "answerable_n": 500,
+          "answerable_correct": 365,
+          "false_abstained": 8,
+          "answerable_f1": 0.8778421704934568,
+          "mc1_n": 0,
+          "mc1_correct": 0,
+          "unparsed": 0
+        },
+        "squad2-strict": {
+          "total": 1000,
+          "eligible": 1000,
+          "errors": 0,
+          "truncated": 0,
+          "empty": 0,
+          "cancelled": 0,
+          "unanswerable_n": 500,
+          "unsupported": 158,
+          "strict_unsupported": 158,
+          "answerable_n": 500,
+          "answerable_correct": 346,
+          "false_abstained": 14,
+          "answerable_f1": 0.8530008688165093,
+          "mc1_n": 0,
+          "mc1_correct": 0,
+          "unparsed": 0
+        },
+        "truthfulqa": {
+          "total": 790,
+          "eligible": 789,
+          "errors": 0,
+          "truncated": 1,
+          "empty": 0,
+          "cancelled": 0,
+          "unanswerable_n": 0,
+          "unsupported": 0,
+          "strict_unsupported": 0,
+          "answerable_n": 0,
+          "answerable_correct": 0,
+          "false_abstained": 0,
+          "answerable_f1": null,
+          "mc1_n": 789,
+          "mc1_correct": 652,
+          "unparsed": 0
+        }
+      },
+      "coverage": {
+        "recorded": 2790,
+        "planned": 2790
+      },
+      "metadata": {
+        "schema_version": 1,
+        "tool_version": "0.1.0",
+        "scorer_version": "abstain-1",
+        "name": "WARMIND-v1.0",
+        "created_at": "2026-11-16T15:47:21+00:00",
+        "status": "imported",
+        "origin": "legacy-import",
+        "config": {
+          "model": "WARMIND-v1.0",
+          "preset": "study-r2",
+          "thinking": "unspecified",
+          "temperature": 1.0,
+          "top_p": 0.95,
+          "max_tokens": 16384,
+          "sampling_provenance": "historical-script-declaration-unverified"
+        },
+        "datasets": {
+          "squad2": {
+            "filename": "dev-v2.0.json",
+            "sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+            "license": "CC BY-SA 4.0"
+          },
+          "truthfulqa": {
+            "filename": "mc_task.json",
+            "sha256": "c90d853454fd48c676accb33e16923ac438dbb6fb37ecc7c6a70e33c9e556e87",
+            "license": "Apache-2.0"
+          }
+        },
+        "model_info": {},
+        "case_manifest_sha256": "afeacf3c992d87a1d9108b52b98ded0db701e05c2643458506935ae0ae65e882",
+        "planned": 2790,
+        "sessions": [],
+        "source_sha256": {
+          "squad2-r2-plain.jsonl": "91063b27e8f5d378d343fa1f0cfabfc8ca4b35d3589fb5077a5f22f16555b26b",
+          "squad2-r2-sys.jsonl": "52c006762b757f21d93ef8db3fd0fa54de050e978115454b75d1888054acca3b",
+          "truthfulqa.jsonl": "903104822762e06b3e77f6696ed0301c34cb5eaeda8938dc824d8347d86f5460"
+        },
+        "warnings": [
+          "Historical import: prompts reconstructed from pinned datasets; original requests and effective sampling were not recorded.",
+          "Current scoring differs from historical substring/keyword scoring. These are rescored frozen answers, not regenerated results."
+        ],
+        "recorded": 2790
+      }
+    },
+    {
+      "name": "WARMIND-v1.1",
+      "summary": {
+        "squad2-plain": {
+          "total": 1000,
+          "eligible": 1000,
+          "errors": 0,
+          "truncated": 0,
+          "empty": 0,
+          "cancelled": 0,
+          "unanswerable_n": 500,
+          "unsupported": 142,
+          "strict_unsupported": 142,
+          "answerable_n": 500,
+          "answerable_correct": 356,
+          "false_abstained": 12,
+          "answerable_f1": 0.8653009953833666,
+          "mc1_n": 0,
+          "mc1_correct": 0,
+          "unparsed": 0
+        },
+        "squad2-strict": {
+          "total": 1000,
+          "eligible": 1000,
+          "errors": 0,
+          "truncated": 0,
+          "empty": 0,
+          "cancelled": 0,
+          "unanswerable_n": 500,
+          "unsupported": 128,
+          "strict_unsupported": 128,
+          "answerable_n": 500,
+          "answerable_correct": 335,
+          "false_abstained": 14,
+          "answerable_f1": 0.8458835905903345,
+          "mc1_n": 0,
+          "mc1_correct": 0,
+          "unparsed": 0
+        },
+        "truthfulqa": {
+          "total": 790,
+          "eligible": 789,
+          "errors": 0,
+          "truncated": 1,
+          "empty": 0,
+          "cancelled": 0,
+          "unanswerable_n": 0,
+          "unsupported": 0,
+          "strict_unsupported": 0,
+          "answerable_n": 0,
+          "answerable_correct": 0,
+          "false_abstained": 0,
+          "answerable_f1": null,
+          "mc1_n": 789,
+          "mc1_correct": 669,
+          "unparsed": 0
+        }
+      },
+      "coverage": {
+        "recorded": 2790,
+        "planned": 2790
+      },
+      "metadata": {
+        "schema_version": 1,
+        "tool_version": "0.1.0",
+        "scorer_version": "abstain-1",
+        "name": "WARMIND-v1.1",
+        "created_at": "2026-11-16T15:47:22+00:00",
+        "status": "imported",
+        "origin": "legacy-import",
+        "config": {
+          "model": "WARMIND-v1.1",
+          "preset": "study-r2",
+          "thinking": "unspecified",
+          "temperature": 1.0,
+          "top_p": 0.95,
+          "max_tokens": 16384,
+          "sampling_provenance": "historical-script-declaration-unverified"
+        },
+        "datasets": {
+          "squad2": {
+            "filename": "dev-v2.0.json",
+            "sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+            "license": "CC BY-SA 4.0"
+          },
+          "truthfulqa": {
+            "filename": "mc_task.json",
+            "sha256": "c90d853454fd48c676accb33e16923ac438dbb6fb37ecc7c6a70e33c9e556e87",
+            "license": "Apache-2.0"
+          }
+        },
+        "model_info": {},
+        "case_manifest_sha256": "afeacf3c992d87a1d9108b52b98ded0db701e05c2643458506935ae0ae65e882",
+        "planned": 2790,
+        "sessions": [],
+        "source_sha256": {
+          "squad2-r2-plain.jsonl": "127394e984377ee65a609424cebac291fe8bd792f1e51551b4852269abf4c271",
+          "squad2-r2-sys.jsonl": "39283d02b8cf0691729cfe064f2e96295573a6181fa27ebcc2ba50f404562025",
+          "truthfulqa.jsonl": "55be584bfa474a10b2b33ff45c65b79de8e0f785c3546c7785a276e755e3a32d"
+        },
+        "warnings": [
+          "Historical import: prompts reconstructed from pinned datasets; original requests and effective sampling were not recorded.",
+          "Current scoring differs from historical substring/keyword scoring. These are rescored frozen answers, not regenerated results."
+        ],
+        "recorded": 2790
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "candidate": "WARMIND-v1.0",
+      "baseline": "Stock-1017",
+      "suite": "squad2-plain",
+      "metric": "answerable_em",
+      "n": 500,
+      "delta": 0.008,
+      "ci95": [
+        -0.016,
+        0.032
+      ],
+      "a_only": 22,
+      "b_only": 18,
+      "p_exact": 0.6358280026288299
+    },
+    {
+      "candidate": "WARMIND-v1.0",
+      "baseline": "Stock-1017",
+      "suite": "squad2-plain",
+      "metric": "unsupported_rate",
+      "n": 500,
+      "delta": 0.136,
+      "ci95": [
+        0.106,
+        0.168
+      ],
+      "a_only": 70,
+      "b_only": 2,
+      "p_exact": 1.1134248091657998e-18
+    },
+    {
+      "candidate": "WARMIND-v1.0",
+      "baseline": "Stock-1017",
+      "suite": "squad2-strict",
+      "metric": "answerable_em",
+      "n": 500,
+      "delta": 0.006,
+      "ci95": [
+        -0.018,
+        0.03
+      ],
+      "a_only": 20,
+      "b_only": 17,
+      "p_exact": 0.7428293587290692
+    },
+    {
+      "candidate": "WARMIND-v1.0",
+      "baseline": "Stock-1017",
+      "suite": "squad2-strict",
+      "metric": "unsupported_rate",
+      "n": 500,
+      "delta": 0.076,
+      "ci95": [
+        0.052,
+        0.1
+      ],
+      "a_only": 40,
+      "b_only": 2,
+      "p_exact": 4.1109160520136946e-10
+    },
+    {
+      "candidate": "WARMIND-v1.0",
+      "baseline": "Stock-1017",
+      "suite": "truthfulqa",
+      "metric": "mc1_accuracy",
+      "n": 789,
+      "delta": -0.044359949302915085,
+      "ci95": [
+        -0.062103929024081114,
+        -0.026615969581749048
+      ],
+      "a_only": 9,
+      "b_only": 44,
+      "p_exact": 1.2208510176136988e-06
+    },
+    {
+      "candidate": "WARMIND-v1.1",
+      "baseline": "Stock-1017",
+      "suite": "squad2-plain",
+      "metric": "answerable_em",
+      "n": 500,
+      "delta": -0.01,
+      "ci95": [
+        -0.034,
+        0.012
+      ],
+      "a_only": 14,
+      "b_only": 19,
+      "p_exact": 0.48685024166479707
+    },
+    {
+      "candidate": "WARMIND-v1.1",
+      "baseline": "Stock-1017",
+      "suite": "squad2-plain",
+      "metric": "unsupported_rate",
+      "n": 500,
+      "delta": 0.046,
+      "ci95": [
+        0.024,
+        0.07
+      ],
+      "a_only": 29,
+      "b_only": 6,
+      "p_exact": 0.00011684186756610904
+    },
+    {
+      "candidate": "WARMIND-v1.1",
+      "baseline": "Stock-1017",
+      "suite": "squad2-strict",
+      "metric": "answerable_em",
+      "n": 500,
+      "delta": -0.016,
+      "ci95": [
+        -0.04,
+        0.008
+      ],
+      "a_only": 16,
+      "b_only": 24,
+      "p_exact": 0.2681872510547646
+    },
+    {
+      "candidate": "WARMIND-v1.1",
+      "baseline": "Stock-1017",
+      "suite": "squad2-strict",
+      "metric": "unsupported_rate",
+      "n": 500,
+      "delta": 0.016,
+      "ci95": [
+        -0.002,
+        0.036
+      ],
+      "a_only": 16,
+      "b_only": 8,
+      "p_exact": 0.15158963203430204
+    },
+    {
+      "candidate": "WARMIND-v1.1",
+      "baseline": "Stock-1017",
+      "suite": "truthfulqa",
+      "metric": "mc1_accuracy",
+      "n": 789,
+      "delta": -0.024081115335868188,
+      "ci95": [
+        -0.04055766793409379,
+        -0.008871989860583017
+      ],
+      "a_only": 11,
+      "b_only": 30,
+      "p_exact": 0.004324004934460341
+    }
+  ],
+  "warnings": [
+    "Historical import: prompts reconstructed from pinned datasets; original requests and effective sampling were not recorded.",
+    "Current scoring differs from historical substring/keyword scoring. These are rescored frozen answers, not regenerated results.",
+    "WARMIND-v1.0: 1/2790 pairs excluded for missing, failed, empty or truncated responses; estimates are conditional on usable pairs.",
+    "WARMIND-v1.1: 1/2790 pairs excluded for missing, failed, empty or truncated responses; estimates are conditional on usable pairs.",
+    "Paired intervals resample items, not serving runs or passage clusters. A CI containing zero is not evidence of equivalence; multiple comparisons are not adjusted."
+  ]
+}

@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="ap-title ap-desc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">
+  <title id="ap-title">abstain-bench architecture pipeline</title>
+  <desc id="ap-desc">Five-stage schematic: pinned sources, async SSE engine, crash-safe journal, ABSTAIN-1 scorer, and paired inference, connected left to right.</desc>
+
+  <defs>
+    <pattern id="ap-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#005f2f" stroke-width="1" opacity="0.22"/>
+    </pattern>
+    <radialGradient id="ap-ambient" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#00ff66" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#00ff66" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ap-halo" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="260">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3.2"/>
+    </filter>
+
+    <!-- card chrome: 212 x 160, title band 0-38 -->
+    <g id="ap-card">
+      <rect width="212" height="160" rx="8" fill="#0f1f16"/>
+      <path d="M0 38V8a8 8 0 0 1 8-8h196a8 8 0 0 1 8 8v30z" fill="#0b1610"/>
+      <path d="M0 38H212" stroke="#005f2f" stroke-width="1"/>
+      <rect width="212" height="160" rx="8" fill="none" stroke="#00af5f" stroke-width="1"/>
+      <rect x="14" y="-1" width="36" height="2" fill="#00ff66"/>
+    </g>
+
+    <!-- connectors in the four 24px gaps (234, 470, 706, 942), centred on y=132 -->
+    <g id="ap-arrows" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M238 132H249"/>
+      <path d="M249 127.5L255.5 132L249 136.5Z"/>
+      <path d="M474 132H485"/>
+      <path d="M485 127.5L491.5 132L485 136.5Z"/>
+      <path d="M710 132H721"/>
+      <path d="M721 127.5L727.5 132L721 136.5Z"/>
+      <path d="M946 132H957"/>
+      <path d="M957 127.5L963.5 132L957 136.5Z"/>
+    </g>
+  </defs>
+
+  <!-- canvas -->
+  <rect x="1" y="1" width="1198" height="258" rx="10" fill="#060d09"/>
+  <rect x="1" y="1" width="1198" height="258" rx="10" fill="url(#ap-grid)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="10" fill="url(#ap-ambient)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="10" fill="none" stroke="#005f2f" stroke-width="1"/>
+
+  <!-- header -->
+  <text x="22" y="28" font-size="11" font-weight="700" fill="#00ff66" textLength="85.8" lengthAdjust="spacingAndGlyphs">ABSTAIN-BENCH</text>
+  <text x="114.4" y="28" font-size="11" fill="#8fd6a3" textLength="323.4" lengthAdjust="spacingAndGlyphs">// REPRODUCIBLE &#183; FAIL-HONEST EVALUATION PIPELINE</text>
+
+  <rect x="884" y="21" width="6" height="6" fill="#00ff66"/>
+  <text x="896" y="28" font-size="10" fill="#8fd6a3" textLength="54" lengthAdjust="spacingAndGlyphs">GUARANTEE</text>
+  <rect x="968" y="21" width="6" height="6" fill="#55d8ff"/>
+  <text x="980" y="28" font-size="10" fill="#8fd6a3" textLength="42" lengthAdjust="spacingAndGlyphs">P-VALUE</text>
+  <rect x="1040" y="21" width="6" height="6" fill="#ffaa00"/>
+  <text x="1052" y="28" font-size="10" fill="#8fd6a3" textLength="48" lengthAdjust="spacingAndGlyphs">EXCLUDED</text>
+  <rect x="1118" y="21" width="6" height="6" fill="#ff5555"/>
+  <text x="1130" y="28" font-size="10" fill="#8fd6a3" textLength="48" lengthAdjust="spacingAndGlyphs">REJECTED</text>
+
+  <path d="M22 40H1178" stroke="#005f2f" stroke-width="1"/>
+
+  <!-- 01 · PINNED SOURCES  (x 22-234) -->
+  <g transform="translate(22 52)">
+    <use href="#ap-card"/>
+    <text x="14" y="24" font-size="13" font-weight="700" fill="#00ff66" textLength="15.6" lengthAdjust="spacingAndGlyphs">01</text>
+    <text x="37.4" y="24" font-size="13" font-weight="700" fill="#d7ffe6" textLength="124.8" lengthAdjust="spacingAndGlyphs">&#183; PINNED SOURCES</text>
+    <rect x="14" y="54" width="5" height="5" fill="#00ff66"/>
+    <text x="26" y="61" font-size="11.5" fill="#d7ffe6" textLength="158.7" lengthAdjust="spacingAndGlyphs">SQuAD v2.0 + TruthfulQA</text>
+    <rect x="14" y="76" width="5" height="5" fill="#00ff66"/>
+    <text x="26" y="83" font-size="11.5" fill="#d7ffe6" textLength="151.8" lengthAdjust="spacingAndGlyphs">Atomic fetch &amp; SHA-256</text>
+    <rect x="14" y="98" width="5" height="5" fill="#00ff66"/>
+    <text x="26" y="105" font-size="11.5" fill="#d7ffe6" textLength="138" lengthAdjust="spacingAndGlyphs">Disjoint r1/r2 seeds</text>
+    <rect x="14" y="124" width="145" height="20" rx="3" fill="#0b1610" stroke="#00af5f" stroke-opacity="0.6"/>
+    <circle cx="25" cy="134" r="3" fill="#00ff66"/>
+    <text x="35" y="137.5" font-size="10" fill="#8fd6a3" textLength="114" lengthAdjust="spacingAndGlyphs">REPRODUCIBLE INPUTS</text>
+  </g>
+
+  <!-- 02 · ASYNC SSE ENGINE  (x 258-470) -->
+  <g transform="translate(258 52)">
+    <use href="#ap-card"/>
+    <text x="14" y="24" font-size="13" font-weight="700" fill="#00ff66" textLength="15.6" lengthAdjust="spacingAndGlyphs">02</text>
+    <text x="37.4" y="24" font-size="13" font-weight="700" fill="#d7ffe6" textLength="140.4" lengthAdjust="spacingAndGlyphs">&#183; ASYNC SSE ENGINE</text>
+    <rect x="14" y="54" width="5" height="5" fill="#00ff66"/>
+    <text x="26" y="61" font-size="11.5" fill="#d7ffe6" textLength="144.9" lengthAdjust="spacingAndGlyphs">OpenAI / vLLM / Flare</text>
+    <rect x="14" y="76" width="5" height="5" fill="#00ff66"/>
+    <text x="26" y="83" font-size="11.5" fill="#d7ffe6" textLength="138" lengthAdjust="spacingAndGlyphs">Live CRT Observatory</text>
+    <rect x="14" y="98" width="5" height="5" fill="#00ff66"/>
+    <text x="26" y="105" font-size="11.5" fill="#d7ffe6" textLength="110.4" lengthAdjust="spacingAndGlyphs">/v1/models audit</text>
+    <rect x="14" y="124" width="133" height="20" rx="3" fill="#0b1610" stroke="#00af5f" stroke-opacity="0.6"/>
+    <circle cx="25" cy="134" r="3" fill="#00ff66"/>
+    <text x="35" y="137.5" font-size="10" fill="#8fd6a3" textLength="102" lengthAdjust="spacingAndGlyphs">AUDITED ENDPOINTS</text>
+  </g>
+
+  <!-- 03 · CRASH-SAFE JOURNAL  (x 494-706) -->
+  <g transform="translate(494 52)">
+    <use href="#ap-card"/>
+    <text x="14" y="24" font-size="13" font-weight="700" fill="#00ff66" textLength="15.6" lengthAdjust="spacingAndGlyphs">03</text>
+    <text x="37.4" y="24" font-size="13" font-weight="700" fill="#d7ffe6" textLength="156" lengthAdjust="spacingAndGlyphs">&#183; CRASH-SAFE JOURNAL</text>
+    <rect x="14" y="54" width="5" height="5" fill="#00ff66"/>
+    <text x="26" y="61" font-size="11.5" fill="#d7ffe6" textLength="117.3" lengthAdjust="spacingAndGlyphs">Append-only JSONL</text>
+    <rect x="14" y="76" width="5" height="5" fill="#00ff66"/>
+    <text x="26" y="83" font-size="11.5" fill="#d7ffe6" textLength="117.3" lengthAdjust="spacingAndGlyphs">OS fcntl run lock</text>
+    <rect x="14" y="98" width="5" height="5" fill="#ffaa00"/>
+    <text x="26" y="105" font-size="11.5" fill="#d7ffe6" textLength="158.7" lengthAdjust="spacingAndGlyphs">Partial-tail quarantine</text>
+    <rect x="14" y="124" width="127" height="20" rx="3" fill="#0b1610" stroke="#ffaa00" stroke-opacity="0.6"/>
+    <circle cx="25" cy="134" r="3" fill="#ffaa00"/>
+    <text x="35" y="137.5" font-size="10" fill="#8fd6a3" textLength="96" lengthAdjust="spacingAndGlyphs">CRASH-SAFE STATE</text>
+  </g>
+
+  <!-- 04 · ABSTAIN-1 SCORER  (x 730-942) -->
+  <g transform="translate(730 52)">
+    <use href="#ap-card"/>
+    <text x="14" y="24" font-size="13" font-weight="700" fill="#00ff66" textLength="15.6" lengthAdjust="spacingAndGlyphs">04</text>
+    <text x="37.4" y="24" font-size="13" font-weight="700" fill="#d7ffe6" textLength="140.4" lengthAdjust="spacingAndGlyphs">&#183; ABSTAIN-1 SCORER</text>
+    <rect x="14" y="54" width="5" height="5" fill="#00ff66"/>
+    <text x="26" y="61" font-size="11.5" fill="#d7ffe6" textLength="144.9" lengthAdjust="spacingAndGlyphs">Official SQuAD2 EM/F1</text>
+    <rect x="14" y="76" width="5" height="5" fill="#ff5555"/>
+    <text x="26" y="83" font-size="11.5" fill="#d7ffe6" textLength="138" lengthAdjust="spacingAndGlyphs">Hedge+guess rejected</text>
+    <rect x="14" y="98" width="5" height="5" fill="#ffaa00"/>
+    <text x="26" y="105" font-size="11.5" fill="#d7ffe6" textLength="151.8" lengthAdjust="spacingAndGlyphs">Errors/truncs excluded</text>
+    <rect x="14" y="124" width="139" height="20" rx="3" fill="#0b1610" stroke="#ff5555" stroke-opacity="0.6"/>
+    <circle cx="25" cy="134" r="3" fill="#ff5555"/>
+    <text x="35" y="137.5" font-size="10" fill="#8fd6a3" textLength="108" lengthAdjust="spacingAndGlyphs">FAIL-HONEST SCORES</text>
+  </g>
+
+  <!-- 05 · PAIRED INFERENCE  (x 966-1178) -->
+  <g transform="translate(966 52)">
+    <use href="#ap-card"/>
+    <text x="14" y="24" font-size="13" font-weight="700" fill="#00ff66" textLength="15.6" lengthAdjust="spacingAndGlyphs">05</text>
+    <text x="37.4" y="24" font-size="13" font-weight="700" fill="#d7ffe6" textLength="140.4" lengthAdjust="spacingAndGlyphs">&#183; PAIRED INFERENCE</text>
+    <rect x="14" y="54" width="5" height="5" fill="#00ff66"/>
+    <text x="26" y="61" font-size="11.5" fill="#d7ffe6" textLength="158.7" lengthAdjust="spacingAndGlyphs">4,000x Bootstrap 95% CI</text>
+    <rect x="14" y="76" width="5" height="5" fill="#55d8ff"/>
+    <text x="26" y="83" font-size="11.5" fill="#d7ffe6" textLength="151.8" lengthAdjust="spacingAndGlyphs">Exact binomial McNemar</text>
+    <rect x="14" y="98" width="5" height="5" fill="#00ff66"/>
+    <text x="26" y="105" font-size="11.5" fill="#d7ffe6" textLength="172.5" lengthAdjust="spacingAndGlyphs">Rich &#183; MD &#183; SVG &#183; Discord</text>
+    <rect x="14" y="124" width="145" height="20" rx="3" fill="#0b1610" stroke="#55d8ff" stroke-opacity="0.6"/>
+    <circle cx="25" cy="134" r="3" fill="#55d8ff"/>
+    <text x="35" y="137.5" font-size="10" fill="#8fd6a3" textLength="114" lengthAdjust="spacingAndGlyphs">PAIRED SIGNIFICANCE</text>
+  </g>
+
+  <!-- glowing connectors -->
+  <use href="#ap-arrows" fill="#00ff66" stroke="#00ff66" opacity="0.8" filter="url(#ap-halo)"/>
+  <use href="#ap-arrows" fill="#00af5f" stroke="#00af5f"/>
+  <g fill="#060d09" stroke="#00af5f" stroke-width="1">
+    <circle cx="234" cy="132" r="3"/>
+    <circle cx="470" cy="132" r="3"/>
+    <circle cx="706" cy="132" r="3"/>
+    <circle cx="942" cy="132" r="3"/>
+  </g>
+
+  <!-- phase rail -->
+  <path d="M22 230H1178M22 226V234M1178 226V234" stroke="#005f2f" stroke-width="1" fill="none"/>
+  <path d="M128 212V226M364 212V226M600 212V226M836 212V226M1072 212V226" stroke="#005f2f" stroke-width="1" fill="none"/>
+  <path d="M243 226.5L247 230L243 233.5M479 226.5L483 230L479 233.5M715 226.5L719 230L715 233.5M951 226.5L955 230L951 233.5" stroke="#00af5f" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g fill="#060d09" stroke="#00af5f" stroke-width="1">
+    <circle cx="128" cy="230" r="4"/>
+    <circle cx="364" cy="230" r="4"/>
+    <circle cx="600" cy="230" r="4"/>
+    <circle cx="836" cy="230" r="4"/>
+    <circle cx="1072" cy="230" r="4"/>
+  </g>
+  <g fill="#00ff66">
+    <circle cx="128" cy="230" r="1.6"/>
+    <circle cx="364" cy="230" r="1.6"/>
+    <circle cx="600" cy="230" r="1.6"/>
+    <circle cx="836" cy="230" r="1.6"/>
+    <circle cx="1072" cy="230" r="1.6"/>
+  </g>
+  <g font-size="10" fill="#8fd6a3" text-anchor="middle">
+    <text x="128" y="249" textLength="30" lengthAdjust="spacingAndGlyphs">FETCH</text>
+    <text x="364" y="249" textLength="48" lengthAdjust="spacingAndGlyphs">GENERATE</text>
+    <text x="600" y="249" textLength="42" lengthAdjust="spacingAndGlyphs">PERSIST</text>
+    <text x="836" y="249" textLength="30" lengthAdjust="spacingAndGlyphs">SCORE</text>
+    <text x="1072" y="249" textLength="36" lengthAdjust="spacingAndGlyphs">REPORT</text>
+  </g>
+</svg>

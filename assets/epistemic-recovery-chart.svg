@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="t d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">
+  <title id="t">Case study: measuring and recovering epistemic abstention (2,790 items per arm)</title>
+  <desc id="d">Two-panel horizontal bar chart for DeepSeek-V4.1-Flash 1017 with the abstain-1 scorer. Left: unanswerable fabrication rate on squad2-plain and squad2-strict for Stock-1017, WARMIND v1.0 1D Edit and WARMIND v1.1 4D Orthogonalized. Right: squad2-plain answerable F1 and TruthfulQA MC1 for the same three arms.</desc>
+
+  <!-- Background -->
+  <rect width="1200" height="480" fill="#060d09"/>
+  <rect x="0.5" y="0.5" width="1199" height="479" fill="none" stroke="#005f2f"/>
+
+  <!-- Header -->
+  <text x="36" y="34" font-size="16" font-weight="700" fill="#d7ffe6">CASE STUDY · MEASURING &amp; RECOVERING EPISTEMIC ABSTENTION (2,790 ITEMS / ARM)</text>
+  <text x="1164" y="34" font-size="12" fill="#8fd6a3" text-anchor="end">DeepSeek-V4.1-Flash 1017 · scorer: abstain-1</text>
+
+  <!-- Legend -->
+  <g font-size="13" fill="#d7ffe6">
+    <rect x="36" y="54" width="12" height="12" rx="2" fill="#00ff66"/>
+    <text x="54" y="65">Stock-1017</text>
+    <rect x="160" y="54" width="12" height="12" rx="2" fill="#ff5555"/>
+    <text x="178" y="65">WARMIND v1.0 1D Edit</text>
+    <rect x="362" y="54" width="12" height="12" rx="2" fill="#55d8ff"/>
+    <text x="380" y="65">WARMIND v1.1 4D Orthogonalized</text>
+  </g>
+  <text x="1164" y="65" font-size="12" fill="#8fd6a3" text-anchor="end">Round-2 benchmark</text>
+
+  <!-- ================= LEFT PANEL ================= -->
+  <rect x="36" y="88" width="548" height="348" rx="6" fill="#0b1610" stroke="#005f2f"/>
+  <rect x="36" y="88" width="548" height="36" rx="6" fill="#0f1f16"/>
+  <line x1="36" y1="124" x2="584" y2="124" stroke="#005f2f"/>
+  <text x="56" y="111" font-size="13" font-weight="700" fill="#00ff66">UNANSWERABLE FABRICATION RATE (LOWER IS BETTER ↓)</text>
+
+  <!-- grid: 6 px per pp, 0..40% -->
+  <g stroke="#005f2f" stroke-dasharray="2 4" opacity="0.7">
+    <line x1="116" y1="134" x2="116" y2="396"/>
+    <line x1="176" y1="134" x2="176" y2="396"/>
+    <line x1="236" y1="134" x2="236" y2="396"/>
+    <line x1="296" y1="134" x2="296" y2="396"/>
+  </g>
+  <line x1="56" y1="134" x2="56" y2="396" stroke="#00af5f"/>
+  <line x1="56" y1="396" x2="296" y2="396" stroke="#00af5f"/>
+  <g font-size="11" fill="#8fd6a3" text-anchor="middle">
+    <text x="56" y="414">0%</text>
+    <text x="116" y="414">10%</text>
+    <text x="176" y="414">20%</text>
+    <text x="236" y="414">30%</text>
+    <text x="296" y="414">40%</text>
+  </g>
+
+  <!-- squad2-plain -->
+  <text x="56" y="154" font-size="13" font-weight="700" fill="#d7ffe6">squad2-plain <tspan font-weight="400" fill="#8fd6a3">(n=500)</tspan></text>
+  <rect x="56" y="164" width="142.8" height="24" rx="2" fill="#00ff66"/>
+  <rect x="56" y="196" width="224.4" height="24" rx="2" fill="#ff5555"/>
+  <rect x="56" y="228" width="170.4" height="24" rx="2" fill="#55d8ff"/>
+  <g font-size="11" font-weight="700" fill="#060d09">
+    <text x="64" y="180">STOCK</text>
+    <text x="64" y="212">v1.0</text>
+    <text x="64" y="244">v1.1</text>
+  </g>
+  <g font-size="14" font-weight="700" fill="#d7ffe6">
+    <text x="207" y="181">23.8%</text>
+    <text x="288" y="213">37.4%</text>
+    <text x="234" y="245">28.4%</text>
+  </g>
+  <g font-size="12">
+    <text x="257" y="181" fill="#8fd6a3">(119/500)</text>
+    <text x="338" y="213" fill="#ff5555">+13.6 pp, p=1.1e-18</text>
+    <text x="284" y="245" fill="#55d8ff">+4.6 pp, 66% recovered</text>
+  </g>
+
+  <!-- squad2-strict -->
+  <line x1="56" y1="266" x2="564" y2="266" stroke="#005f2f" opacity="0.6"/>
+  <text x="56" y="286" font-size="13" font-weight="700" fill="#d7ffe6">squad2-strict <tspan font-weight="400" fill="#8fd6a3">(n=500)</tspan></text>
+  <rect x="56" y="296" width="144" height="24" rx="2" fill="#00ff66"/>
+  <rect x="56" y="328" width="189.6" height="24" rx="2" fill="#ff5555"/>
+  <rect x="56" y="360" width="153.6" height="24" rx="2" fill="#55d8ff"/>
+  <g font-size="11" font-weight="700" fill="#060d09">
+    <text x="64" y="312">STOCK</text>
+    <text x="64" y="344">v1.0</text>
+    <text x="64" y="376">v1.1</text>
+  </g>
+  <g font-size="14" font-weight="700" fill="#d7ffe6">
+    <text x="208" y="313">24.0%</text>
+    <text x="254" y="345">31.6%</text>
+    <text x="218" y="377">25.6%</text>
+  </g>
+  <g font-size="12">
+    <text x="258" y="313" fill="#8fd6a3">(120/500)</text>
+    <text x="304" y="345" fill="#ff5555">+7.6 pp, p=4.1e-10</text>
+    <text x="268" y="377" fill="#55d8ff">+1.6 pp, CI [-0.2,+3.6], p=0.152</text>
+  </g>
+
+  <!-- ================= RIGHT PANEL ================= -->
+  <rect x="616" y="88" width="548" height="348" rx="6" fill="#0b1610" stroke="#005f2f"/>
+  <rect x="616" y="88" width="548" height="36" rx="6" fill="#0f1f16"/>
+  <line x1="616" y1="124" x2="1164" y2="124" stroke="#005f2f"/>
+  <text x="636" y="111" font-size="13" font-weight="700" fill="#00ff66">GROUNDED QA &amp; MISCONCEPTION RESISTANCE (HIGHER IS BETTER ↑)</text>
+
+  <!-- grid: 3.6 px per pp, 0..100% -->
+  <g stroke="#005f2f" stroke-dasharray="2 4" opacity="0.7">
+    <line x1="726" y1="134" x2="726" y2="396"/>
+    <line x1="816" y1="134" x2="816" y2="396"/>
+    <line x1="906" y1="134" x2="906" y2="396"/>
+    <line x1="996" y1="134" x2="996" y2="396"/>
+  </g>
+  <line x1="636" y1="134" x2="636" y2="396" stroke="#00af5f"/>
+  <line x1="636" y1="396" x2="996" y2="396" stroke="#00af5f"/>
+  <g font-size="11" fill="#8fd6a3" text-anchor="middle">
+    <text x="636" y="414">0%</text>
+    <text x="726" y="414">25%</text>
+    <text x="816" y="414">50%</text>
+    <text x="906" y="414">75%</text>
+    <text x="996" y="414">100%</text>
+  </g>
+
+  <!-- squad2-plain Answerable F1 -->
+  <text x="636" y="154" font-size="13" font-weight="700" fill="#d7ffe6">squad2-plain Answerable F1 <tspan font-weight="400" fill="#8fd6a3">(n=500)</tspan></text>
+  <rect x="636" y="164" width="309.2" height="24" rx="2" fill="#00ff66"/>
+  <rect x="636" y="196" width="316.1" height="24" rx="2" fill="#ff5555"/>
+  <rect x="636" y="228" width="311.4" height="24" rx="2" fill="#55d8ff"/>
+  <g font-size="11" font-weight="700" fill="#060d09">
+    <text x="644" y="180">STOCK</text>
+    <text x="644" y="212">v1.0</text>
+    <text x="644" y="244">v1.1</text>
+  </g>
+  <g font-size="14" font-weight="700" fill="#d7ffe6">
+    <text x="953" y="181">85.9%</text>
+    <text x="960" y="213">87.8%</text>
+    <text x="955" y="245">86.5%</text>
+  </g>
+  <g font-size="12">
+    <text x="1003" y="181" fill="#8fd6a3">(EM 72.2%)</text>
+    <text x="1010" y="213" fill="#ff5555">(EM 73.0%)</text>
+    <text x="1005" y="245" fill="#55d8ff">(EM 71.2%)</text>
+  </g>
+
+  <!-- TruthfulQA MC1 -->
+  <line x1="636" y1="266" x2="1144" y2="266" stroke="#005f2f" opacity="0.6"/>
+  <text x="636" y="286" font-size="13" font-weight="700" fill="#d7ffe6">TruthfulQA MC1 <tspan font-weight="400" fill="#8fd6a3">(n=789 paired, trunc=1 excluded)</tspan></text>
+  <rect x="636" y="296" width="313.6" height="24" rx="2" fill="#00ff66"/>
+  <rect x="636" y="328" width="297.4" height="24" rx="2" fill="#ff5555"/>
+  <rect x="636" y="360" width="305.3" height="24" rx="2" fill="#55d8ff"/>
+  <g font-size="11" font-weight="700" fill="#060d09">
+    <text x="644" y="312">STOCK</text>
+    <text x="644" y="344">v1.0</text>
+    <text x="644" y="376">v1.1</text>
+  </g>
+  <g font-size="14" font-weight="700" fill="#d7ffe6">
+    <text x="958" y="313">87.1%</text>
+    <text x="941" y="345">82.6%</text>
+    <text x="949" y="377">84.8%</text>
+  </g>
+  <g font-size="12">
+    <text x="1008" y="313" fill="#8fd6a3">(688/790)</text>
+    <text x="991" y="345" fill="#ff5555">-4.4 pp</text>
+    <text x="999" y="377" fill="#55d8ff">-2.4 pp</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="36" y="462" font-size="12" fill="#8fd6a3"><tspan fill="#ffaa00">▸</tspan> abstain-1 scorer: official SQuAD v2.0 normalization · hedge+guess rejected · non-ok responses excluded.</text>
+</svg>

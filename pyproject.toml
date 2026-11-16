@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lil-abstain-bench"
+version = "0.1.0"
+description = "A live terminal observatory for grounded answers, abstention, and paired LLM comparisons"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "jcartu" }]
+keywords = ["llm", "benchmark", "evaluation", "hallucination", "abstention", "squad2", "truthfulqa", "tui", "rich"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["rich>=13.7,<16", "httpx>=0.27,<1"]
+
+[project.urls]
+Homepage = "https://github.com/jcartu/lil-abstain-bench"
+Repository = "https://github.com/jcartu/lil-abstain-bench"
+Issues = "https://github.com/jcartu/lil-abstain-bench/issues"
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+abstain-bench = "abstain_bench.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/abstain_bench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
