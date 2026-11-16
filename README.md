@@ -17,6 +17,7 @@
   <a href="#presets--sha-256-pinned-datasets">Presets</a> ·
   <a href="#cli-subcommand-reference">CLI</a> ·
   <a href="#run-directory-schema">Run Schema</a> ·
+  <a href="#acknowledgments">Acknowledgments</a> ·
   <a href="#development--license">License</a>
 </p>
 
@@ -279,6 +280,11 @@ Each run is a self-contained directory, e.g. `runs/warmind-v1.1-r2/`:
 | `interrupted-tail.bin` | Partial trailing bytes set aside from an interrupted write; present only after an unclean stop |
 
 `resume` reads `cases.jsonl` and `responses.jsonl` to skip completed cases. `replay` reads the same files and makes no network calls.
+
+## Acknowledgments
+
+- **[`el8` (`@original-el8`)](https://github.com/original-el8)** — thank you for sparking the idea to turn our ad-hoc epistemic-abstention and fabrication checks into a real, standalone benchmark test that anyone can run reproducibly.
+- **[Local Inference Lab (LiL)](https://github.com/local-inference-lab)** — grateful to be part of the LiL community, whose open engineering culture, rigorous peer testing, and [`llm-inference-bench`](https://github.com/local-inference-lab/llm-inference-bench) Phosphor-CRT aesthetic directly inspired this tool.
 
 ## Development & License
 
