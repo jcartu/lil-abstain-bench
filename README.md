@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-banner.svg" alt="ABSTAIN — Epistemic Abstention & Grounding Observatory" width="100%"/></p>
+<p align="center"><img src="assets/ferrari-header.png" width="100%" alt="ABSTAIN: Epistemic Abstention and Grounding Observatory"></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-39d353?style=flat-square" alt="MIT License"/></a>
